@@ -216,3 +216,9 @@ html[data-tema="oscuro"] .ok-box{background:#12301d;color:#8fe0ac}
 .ajustes-fila{display:flex;gap:8px;flex-wrap:wrap}
 .pal{width:36px;height:36px;border-radius:50%;border:3px solid var(--card);box-shadow:0 0 0 2px var(--linea)}
 .pal.on{box-shadow:0 0 0 3px var(--c2)}
+
+/* instalar como app */
+.instalar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--suave);border-bottom:1px solid var(--linea);color:var(--tinta);font-size:.9rem}
+.instalar .i-t{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:2px}
+.instalar .i-t span{color:var(--apagado);font-size:.85rem}
+.instalar .i-b{display:flex;gap:8px;flex:0 0 auto}
